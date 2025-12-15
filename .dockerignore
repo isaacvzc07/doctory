@@ -1,0 +1,43 @@
+node_modules
+dist
+.DS_Store
+
+.cursor/rules/kluster-code-verify.mdc
+.kluster
+
+# Local Netlify folder
+.netlify
+
+# Environment files - allow .env.example but ignore actual .env
+.env
+.env.local
+.env.stripe
+!.env.example
+
+# Vite cache
+.vite
+
+# Playwright screenshots
+.playwright-mcp
+
+# Debug files
+debug-*.png
+
+# Supabase temp
+supabase/.temp
+
+# Logs
+*.log
+.api.log
+.vite.log
+
+# Backup files
+*.bak
+server/*.bak
+
+# IDE
+.idea
+.vscode
+
+# Test coverage
+coverage
